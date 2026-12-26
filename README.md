@@ -11,9 +11,6 @@ my network lab.
 - Troubleshooting
 
 ## Screenshots
-
-Coming Soon
-
 Added screenshots documenting VMware NAT configuration,
 DHCP addressing, Windows Server network diagnostics,
 pfSense interface discovery, and gateway verification.
