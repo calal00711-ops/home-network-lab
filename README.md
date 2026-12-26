@@ -3,12 +3,7 @@
 This is where I will document
 my network lab.
 
-## What I am learning
-
-- Routers
-- Switches
-- IP Addresses
-- Troubleshooting
+## What I am learning.
 
 ## Screenshots
 Added screenshots documenting VMware NAT configuration,
